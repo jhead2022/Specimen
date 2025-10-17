@@ -1,0 +1,1134 @@
+.frame {
+  overflow-x: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 10040px;
+  position: relative;
+}
+
+.frame .rectangle {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  width: 1440px;
+  height: 10030px;
+  background-color: #000000;
+}
+
+.frame .text-wrapper {
+  position: absolute;
+  top: 2898px;
+  left: 244px;
+  width: 266px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .nunito-comes-in {
+  position: absolute;
+  top: 3882px;
+  left: 244px;
+  width: 729px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #d3beff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .div {
+  position: absolute;
+  top: 6696px;
+  left: 448px;
+  width: 749px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 32px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .p {
+  position: absolute;
+  top: 3363px;
+  left: 477px;
+  width: 720px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 32px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-2 {
+  position: absolute;
+  top: 128px;
+  left: 102px;
+  width: 1242px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  color: #8345ff;
+  font-size: 180px;
+  text-align: center;
+  letter-spacing: 102.60px;
+  line-height: normal;
+}
+
+.frame .text-wrapper-3 {
+  position: absolute;
+  top: 4080px;
+  left: 608px;
+  width: 742px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 900;
+  color: #8345ff;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-4 {
+  position: absolute;
+  top: 6878px;
+  left: 102px;
+  width: 773px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  color: #ababab;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-5 {
+  top: 4326px;
+  left: 617px;
+  width: 733px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  position: absolute;
+  color: #8345ff;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-6 {
+  top: 7124px;
+  left: 107px;
+  width: 750px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  position: absolute;
+  font-style: italic;
+  color: #ababab;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-7 {
+  top: 4572px;
+  left: 625px;
+  width: 725px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+  position: absolute;
+  color: #8345ff;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-8 {
+  top: 7370px;
+  left: 93px;
+  width: 768px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+  position: absolute;
+  font-style: italic;
+  color: #ababab;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-9 {
+  top: 4818px;
+  left: 642px;
+  width: 701px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  position: absolute;
+  color: #8345ff;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-10 {
+  top: 7616px;
+  left: 101px;
+  width: 743px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  position: absolute;
+  font-style: italic;
+  color: #ababab;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-11 {
+  top: 5064px;
+  left: 643px;
+  width: 703px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 500;
+  position: absolute;
+  color: #8345ff;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-12 {
+  top: 7862px;
+  left: 98px;
+  width: 745px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 500;
+  position: absolute;
+  font-style: italic;
+  color: #ababab;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-13 {
+  top: 5310px;
+  left: 648px;
+  width: 695px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  position: absolute;
+  color: #8345ff;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-14 {
+  top: 8108px;
+  left: 99px;
+  width: 737px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  position: absolute;
+  font-style: italic;
+  color: #ababab;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-15 {
+  top: 5556px;
+  left: 654px;
+  width: 690px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 300;
+  position: absolute;
+  color: #8345ff;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-16 {
+  top: 8354px;
+  left: 98px;
+  width: 731px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 300;
+  position: absolute;
+  font-style: italic;
+  color: #ababab;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-17 {
+  top: 5802px;
+  left: 658px;
+  width: 690px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 200;
+  position: absolute;
+  color: #8345ff;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-18 {
+  top: 8600px;
+  left: 94px;
+  width: 731px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 200;
+  position: absolute;
+  font-style: italic;
+  color: #ababab;
+  font-size: 183px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-19 {
+  position: absolute;
+  top: 2918px;
+  left: 371px;
+  width: 497px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  color: #ababab;
+  font-size: 350px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-20 {
+  position: absolute;
+  top: 2918px;
+  left: 597px;
+  width: 497px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  color: #ababab;
+  font-size: 350px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-21 {
+  top: 374px;
+  left: 136px;
+  width: 1168px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+  color: #d3beff;
+  font-size: 145px;
+  letter-spacing: 82.65px;
+  position: absolute;
+  text-align: center;
+  line-height: normal;
+}
+
+.frame .text-wrapper-22 {
+  top: 587px;
+  left: 287px;
+  width: 870px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  color: #ababab;
+  font-size: 108px;
+  letter-spacing: 61.56px;
+  position: absolute;
+  text-align: center;
+  line-height: normal;
+}
+
+.frame .text-wrapper-23 {
+  position: absolute;
+  top: 976px;
+  left: 605px;
+  width: 750px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  color: #d3beff;
+  font-size: 104px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-24 {
+  position: absolute;
+  top: 2090px;
+  left: 163px;
+  width: 385px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  color: #d3beff;
+  font-size: 150px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-25 {
+  position: absolute;
+  top: 1866px;
+  left: 902px;
+  width: 385px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  color: #d3beff;
+  font-size: 150px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-26 {
+  top: 749px;
+  left: 287px;
+  width: 870px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 70px;
+  letter-spacing: 39.90px;
+  position: absolute;
+  text-align: center;
+  line-height: normal;
+}
+
+.frame .text-wrapper-27 {
+  position: absolute;
+  top: 1762px;
+  left: 122px;
+  width: 448px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #d3beff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-28 {
+  position: absolute;
+  top: 2130px;
+  left: 850px;
+  width: 468px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #d3beff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .rectangle-2 {
+  position: absolute;
+  top: 1964px;
+  left: 748px;
+  width: 219px;
+  height: 10px;
+  background-color: #8345ff;
+  border-radius: 100px;
+  transform: rotate(-90deg);
+}
+
+.frame .rectangle-3 {
+  position: absolute;
+  top: 6292px;
+  left: 748px;
+  width: 219px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+  transform: rotate(-90deg);
+}
+
+.frame .rectangle-4 {
+  position: absolute;
+  top: 8982px;
+  left: 1204px;
+  width: 219px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+  transform: rotate(-90deg);
+}
+
+.frame .rectangle-5 {
+  position: absolute;
+  top: 9190px;
+  left: 18px;
+  width: 219px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+  transform: rotate(-90deg);
+}
+
+.frame .rectangle-6 {
+  position: absolute;
+  top: 6292px;
+  left: 474px;
+  width: 219px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+  transform: rotate(-90deg);
+}
+
+.frame .rectangle-7 {
+  position: absolute;
+  top: 2176px;
+  left: 470px;
+  width: 227px;
+  height: 10px;
+  background-color: #8345ff;
+  border-radius: 100px;
+  transform: rotate(-90deg);
+}
+
+.frame .rectangle-8 {
+  position: absolute;
+  top: 1168px;
+  left: 320px;
+  width: 343px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+  transform: rotate(-90deg);
+}
+
+.frame .rectangle-9 {
+  position: absolute;
+  top: 2890px;
+  left: -44px;
+  width: 343px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+  transform: rotate(-90deg);
+}
+
+.frame .rectangle-10 {
+  position: absolute;
+  top: 3806px;
+  left: 1142px;
+  width: 343px;
+  height: 10px;
+  background-color: #8345ff;
+  border-radius: 100px;
+  transform: rotate(-90deg);
+}
+
+.frame .rectangle-11 {
+  position: absolute;
+  top: 1216px;
+  left: 363px;
+  width: 440px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+  transform: rotate(-90deg);
+}
+
+.frame .rectangle-12 {
+  position: absolute;
+  top: 2068px;
+  left: 852px;
+  width: 466px;
+  height: 10px;
+  background-color: #8345ff;
+  border-radius: 100px;
+}
+
+.frame .rectangle-13 {
+  position: absolute;
+  top: 6397px;
+  left: 852px;
+  width: 466px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+}
+
+.frame .rectangle-14 {
+  position: absolute;
+  top: 6397px;
+  left: 122px;
+  width: 466px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+}
+
+.frame .rectangle-15 {
+  position: absolute;
+  top: 2068px;
+  left: 122px;
+  width: 466px;
+  height: 10px;
+  background-color: #8345ff;
+  border-radius: 100px;
+}
+
+.frame .rectangle-16 {
+  position: absolute;
+  top: 1334px;
+  left: 122px;
+  width: 375px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+}
+
+.frame .rectangle-17 {
+  position: absolute;
+  top: 1431px;
+  left: 122px;
+  width: 466px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+}
+
+.frame .rectangle-18 {
+  position: absolute;
+  top: 997px;
+  left: 122px;
+  width: 1196px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+}
+
+.frame .rectangle-19 {
+  position: absolute;
+  top: 9086px;
+  left: 122px;
+  width: 1196px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+}
+
+.frame .rectangle-20 {
+  position: absolute;
+  top: 2723px;
+  left: 122px;
+  width: 1196px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 100px;
+}
+
+.frame .rectangle-21 {
+  position: absolute;
+  top: 3639px;
+  left: 119px;
+  width: 1199px;
+  height: 10px;
+  background-color: #8345ff;
+  border-radius: 100px;
+}
+
+.frame .text-wrapper-29 {
+  position: absolute;
+  top: 4173px;
+  left: 64px;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #8345ff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-30 {
+  top: 4419px;
+  left: 111px;
+  position: absolute;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #8345ff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-31 {
+  position: absolute;
+  top: 4649px;
+  left: 55px;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #8345ff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-32 {
+  position: absolute;
+  top: 4911px;
+  left: 110px;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #8345ff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-33 {
+  position: absolute;
+  top: 5141px;
+  left: 91px;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #8345ff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-34 {
+  position: absolute;
+  top: 5403px;
+  left: 89px;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #8345ff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-35 {
+  position: absolute;
+  top: 5649px;
+  left: 59px;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #8345ff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-36 {
+  top: 5895px;
+  left: 115px;
+  position: absolute;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  color: #8345ff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .vector {
+  position: absolute;
+  top: 3022px;
+  left: 580px;
+  width: 79px;
+  height: 41px;
+}
+
+.frame .text-wrapper-37 {
+  position: absolute;
+  top: 6971px;
+  left: 1180px;
+  width: 242px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #ababab;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-38 {
+  position: absolute;
+  top: 7217px;
+  left: 1080px;
+  width: 335px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #ababab;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-39 {
+  position: absolute;
+  top: 7447px;
+  left: 1180px;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #ababab;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-40 {
+  position: absolute;
+  top: 7709px;
+  left: 1080px;
+  width: 333px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #ababab;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-41 {
+  position: absolute;
+  top: 7939px;
+  left: 1100px;
+  width: 294px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #ababab;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-42 {
+  position: absolute;
+  top: 8201px;
+  left: 1153px;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #ababab;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-43 {
+  position: absolute;
+  top: 8447px;
+  left: 1153px;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #ababab;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-44 {
+  position: absolute;
+  top: 8693px;
+  left: 945px;
+  width: 410px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #ababab;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .HISTORY {
+  position: absolute;
+  top: 1643px;
+  left: 107px;
+  width: 227px;
+  height: 65px;
+  display: flex;
+}
+
+.frame .text-wrapper-45 {
+  flex: 1;
+  width: 227px;
+  color: #8345ff;
+  font-size: 48px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .STYLE {
+  position: absolute;
+  top: 2793px;
+  left: 635px;
+  width: 170px;
+  height: 65px;
+  display: flex;
+}
+
+.frame .text-wrapper-46 {
+  flex: 1;
+  width: 170px;
+  color: #ababab;
+  font-size: 54px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .WEIGHTS {
+  position: absolute;
+  top: 3725px;
+  left: 119px;
+  width: 227px;
+  height: 65px;
+  display: flex;
+}
+
+.frame .text-wrapper-47 {
+  flex: 1;
+  width: 227px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  color: #d3beff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .ITALICS {
+  position: absolute;
+  top: 6524px;
+  left: 625px;
+  width: 197px;
+  height: 65px;
+  display: flex;
+}
+
+.frame .text-wrapper-48 {
+  flex: 1;
+  width: 197px;
+  font-size: 54px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  color: #ffffff;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .rectangle-22 {
+  position: absolute;
+  top: 9579px;
+  left: 0;
+  width: 1440px;
+  height: 461px;
+  background-color: #8345ff;
+}
+
+.frame .text-wrapper-49 {
+  position: absolute;
+  top: 9277px;
+  left: 297px;
+  width: 853px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 500;
+  color: #d3beff;
+  font-size: 128px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-50 {
+  position: absolute;
+  top: 9749px;
+  left: 46px;
+  width: 1330px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 64px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .component {
+  top: 1024px;
+  background-color: #8345ff;
+  position: absolute;
+  left: 120px;
+  width: 345px;
+  height: 60px;
+  border-radius: 100.5px;
+}
+
+.frame .text-wrapper-51 {
+  position: absolute;
+  width: 40.29%;
+  height: 73.33%;
+  top: 13.33%;
+  left: 29.86%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d3beff;
+  font-size: 32px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .div-wrapper {
+  top: 1101px;
+  background-color: #ababab;
+  position: absolute;
+  left: 120px;
+  width: 345px;
+  height: 60px;
+  border-radius: 100.5px;
+}
+
+.frame .text-wrapper-52 {
+  position: absolute;
+  width: 28.41%;
+  height: 73.33%;
+  top: 13.33%;
+  left: 35.65%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 32px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .component-2 {
+  top: 1179px;
+  background-color: #8345ff;
+  position: absolute;
+  left: 120px;
+  width: 345px;
+  height: 60px;
+  border-radius: 100.5px;
+}
+
+.frame .text-wrapper-53 {
+  position: absolute;
+  width: 38.26%;
+  height: 73.33%;
+  top: 13.33%;
+  left: 30.72%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  color: #d3beff;
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .component-3 {
+  top: 1256px;
+  background-color: #ababab;
+  position: absolute;
+  left: 120px;
+  width: 345px;
+  height: 60px;
+  border-radius: 100.5px;
+}
+
+.frame .text-wrapper-54 {
+  position: absolute;
+  width: 33.91%;
+  height: 73.33%;
+  top: 13.33%;
+  left: 33.04%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  color: #ffffff;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
